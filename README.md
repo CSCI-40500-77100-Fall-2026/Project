@@ -32,6 +32,8 @@ both acceptable. Table 1.2 lists where to get the information.>
 
 ## Testing
 
+See [docs/testing.md](docs/testing.md).
+
 <How to run the tests, and what they cover.>
 
 ```
